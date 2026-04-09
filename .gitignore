@@ -1,0 +1,13 @@
+# Python cache and virtualenvs
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Local environment files
+.env
+
+# Generated analysis output
+app/output/*
+!app/output/.gitkeep
